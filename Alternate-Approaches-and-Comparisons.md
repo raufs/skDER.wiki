@@ -1,5 +1,7 @@
 ## Comparison to dRep and gallah for collapsing redundancy of _Enterococcus_ genomes
 
+#### The below content is not too far off from the truth, but I am still revising to reflect an extra genome being selected from the overflow error affecting version 1.
+
 We performed a quick comparison of dRep with skDER using similar parameters. dRep was run using FastANI as the secondary clustering method with a secondary ANI cutoff of 99%. skDER was run using an ANI cutoff of 99%, an alignment fraction similarity cutoff of 90%, and a maximum alignment fraction difference cutoff of 10%. 
 
 From the input of 5,291 _Enterococcus_ genomes from GTDB R207, dRep selected 463 representatives (taking ~266 minutes with 30 cpus), gallah selected 472 representatives (taking ~546 minutes with 30 cpus) and skDER selected 437 representatives (taking ~21 minutes with 30 cpus). 
