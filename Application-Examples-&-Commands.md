@@ -17,11 +17,11 @@ We think skDER can similarly be used for this application - however - without ac
 ### 1. Input is a user-provided genome set
 
 ```bash
-skDER.py -g Ecoli_genome_1.gbk Ecoli_genome_2.gbk Ecoli_genome_3.gbk -o skDER_Results/ -c 10
+skder -g Ecoli_genome_1.gbk Ecoli_genome_2.gbk Ecoli_genome_3.gbk -o skDER_Results/ -c 10
 ```
 
 ### 2. Input is a genus/species ID from GTDB R214:
 
 ```bash
-skDER.py -t "Cutibacterium avidum" -o skDER_Results/ -c 10
+skder -t "Cutibacterium avidum" -o skDER_Results/ -c 10
 ```
