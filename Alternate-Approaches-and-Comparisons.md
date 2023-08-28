@@ -1,4 +1,4 @@
-## Comparison to dRep and gallah for collapsing redundancy of _Enterococcus_ genomes
+## Comparison to dRep and galah for collapsing redundancy of _Enterococcus_ genomes
 
 We performed a quick comparison of dRep with skDER using similar cutoffs/parameters. dRep was run using FastANI as the secondary clustering method with a secondary ANI cutoff of 99%. skDER was run using an ANI cutoff of 99%, an alignment fraction similarity cutoff of 90%, and a maximum alignment fraction difference cutoff of 10%.
 
