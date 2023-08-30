@@ -14,10 +14,10 @@ We think skDER can similarly be used for this application - however - without ac
 
 ## Example Usage Commands:
 
-### 1. Input is a user-provided genome set
+### 1. Input is a user-provided genome set in FASTA format
 
 ```bash
-skder -g Ecoli_genome_1.gbk Ecoli_genome_2.gbk Ecoli_genome_3.gbk -o skDER_Results/ -c 10
+skder -g Ecoli_genome_1.fna Ecoli_genome_2.fna Ecoli_genome_3.fna -o skDER_Results/ -c 10
 ```
 
 ### 2. Input is a genus/species ID from GTDB R214:
