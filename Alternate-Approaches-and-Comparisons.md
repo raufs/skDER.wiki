@@ -2,7 +2,9 @@
 
 The following are stats from benchmarking skDER (v1.0.7 using skani v0.2.0) with dRep (v3.2.2) and galah (v0.3.1) using similar cutoffs/parameters. dRep was run using FastANI as the secondary clustering method. An ANI % threshold of 99% was used for all methods, but otherwise default parameters were used for all methods with 30 threads. Note, skDER employs a stringent 90% aligned fraction (AF) cutoff by default. 
 
-All methods selected at least a single representative genome for each of the 92 distinct species belonging to _Enterococcus_ or _Enterococcus_-like genera in GTDB R207. Here are additional details:
+All methods selected at least a single representative genome for each of the 92 distinct species belonging to _Enterococcus_ or _Enterococcus_-like genera in GTDB R207. 
+
+Here are additional details:
 
 |Program/Method|Time in Minutes|# Representative Genomes Selected (% of Total Genomes)|
 |--------------------|------|---------|
