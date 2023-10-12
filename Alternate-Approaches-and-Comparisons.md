@@ -47,3 +47,7 @@ One approach to selecting representative genomes might be to construct a phyloge
 #### 2. Intra-species identification of strains using PopPunk 
 
 [PopPunk](https://genome.cshlp.org/content/early/2019/01/16/gr.241455.118) might also be of interest to users interested in clustering genomes within a species into strain clusters, after which they can select representatives based on N50 or other metrics. PopPunk's infrastructure is well designed for scalability.
+
+#### 3. Fast genome clustering using k-mer sketching with RabbitTclust
+
+[RabbitTClust](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-023-02961-6) seems fast and extremely useful to cluster very large datasets (100s of thousands to million). It is based on k-mer sketches and thus does not assess ANI exactly during the clustering process.
