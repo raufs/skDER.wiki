@@ -21,7 +21,8 @@ Because the number of representative _E. faecalis_ genomes was a major differenc
 |dRep (MASH & FastANI)|101|10,787 (60.5%)|
 |galah (Dashing & FastANI)|99|11,025 (61.8%)|
 |skDER - dynamic dereplication (skani)|66|10,263 (57.6%)|  
-|skDER - greedy dereplication (skani)|205|14,546 (81.6%)|
+|skDER - greedy dereplication with 90% (default in skDER) AF cutoff (skani)|205|14,546 (81.6%)|
+|skDER - greedy dereplication with 25% (default in dRep) AF cutoff (skani)|73|9,627 (53.9%)|
 
 ## Alternative Approaches to Consider
 
