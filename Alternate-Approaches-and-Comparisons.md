@@ -12,7 +12,7 @@ Here are additional details:
 |galah (Dashing & FastANI)|~546|472 (8.9%)|
 |skDER - dynamic dereplication (skani)|~41|459 (8.7%)|
 |skDER - greedy dereplication with 90% (default in skDER) AF cutoff (skani)|~37|807 (15.3%)|
-|skDER - greedy dereplication with 25% (default in dRep) AF cutoff (skani)|~53|412 (7.8%)|
+|skDER - greedy dereplication with 25% AF cutoff (skani)|~53|412 (7.8%)|
 
 Because the number of representative _E. faecalis_ genomes was a major difference between the methods, we assessed how many unique genes or ortholog groups were found for the sets of representative genomes for the species. To do this we ran Panaroo to profile orthologous genes across the full set of 1902 *E. faecalis* (classified as such and for which we were able to download a genome from NCBI) and found that the total number of 17,829 unique genes are present in the known/charted in *E. faecalis* pangenome. 
 
@@ -22,7 +22,7 @@ Because the number of representative _E. faecalis_ genomes was a major differenc
 |galah (Dashing & FastANI)|99|11,025 (61.8%)|
 |skDER - dynamic dereplication (skani)|66|10,263 (57.6%)|  
 |skDER - greedy dereplication with 90% (default in skDER) AF cutoff (skani)|205|14,546 (81.6%)|
-|skDER - greedy dereplication with 25% (default in dRep) AF cutoff (skani)|73|9,627 (53.9%)|
+|skDER - greedy dereplication with 25% AF cutoff (skani)|73|9,627 (53.9%)|
 
 ## Alternative Approaches to Consider
 
