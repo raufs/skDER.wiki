@@ -8,11 +8,11 @@ Here are additional details:
 
 |Program/Method|Time in Minutes|# Representative Genomes Selected (% of Total Genomes)|
 |--------------------|------|---------|
-|dRep (MASH & FastANI)|X|463 (8.8%)|
-|galah (Dashing & FastANI)|X|472 (8.9%)|
-|skDER - dynamic dereplication (skani)|X|459 (8.7%)|
-|skDER - greedy dereplication with 90% (default in skDER) AF cutoff (skani)|X|807 (15.3%)|
-|skDER - greedy dereplication with 25% AF cutoff (skani)|X|412 (7.8%)|
+|dRep (MASH & FastANI)|>1000|463 (8.8%)|
+|galah (Dashing & FastANI)|466|472 (8.9%)|
+|skDER - dynamic dereplication (skani)|40|459 (8.7%)|
+|skDER - greedy dereplication with 90% (default in skDER) AF cutoff (skani)|34|807 (15.3%)|
+|skDER - greedy dereplication with 25% AF cutoff (skani)|35|412 (7.8%)|
 
 ***Currently re-calcultating runtimes to better account for I/O usage by other process that ran concurrently for the first time estimates.***
 
