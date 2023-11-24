@@ -9,6 +9,7 @@ Here are additional details:
 |Program/Method|Time in Minutes|# Representative Genomes Selected (% of Total Genomes)|
 |--------------------|------|---------|
 |dRep (MASH & FastANI)|>1000|463 (8.8%)|
+|dRep - without CheckM (MASH & FastANI)|>1000|467 (8.8%)|
 |galah (Dashing & FastANI)|466|472 (8.9%)|
 |skDER - dynamic dereplication (skani)|40|459 (8.7%)|
 |skDER - greedy dereplication with 90% (default in skDER) AF cutoff (skani)|34|807 (15.3%)|
@@ -19,6 +20,7 @@ Because the number of representative _E. faecalis_ genomes was a major differenc
 |Program/Method|# Representative *E. faecalis* Genomes Selected (% of Total Genomes)|Panaroo genes discovered (% of Comprehensive Pangenome)| 
 |--------------------|------|---------|
 |dRep (MASH & FastANI)|101|10,787 (60.5%)|
+|dRep - without CheckM (MASH & FastANI)|101|11,185 (62.7%)|
 |galah (Dashing & FastANI)|99|11,025 (61.8%)|
 |skDER - dynamic dereplication (skani)|66|10,263 (57.6%)|  
 |skDER - greedy dereplication with 90% (default in skDER) AF cutoff (skani)|205|14,546 (81.6%)|
