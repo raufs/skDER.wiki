@@ -1,32 +1,6 @@
 ## Comparison to dRep and galah for collapsing redundancy of _Enterococcus_ genomes 
 
-The following are stats from benchmarking skDER (v1.0.7 using skani v0.2.0) with dRep (v3.2.2) and galah (v0.3.1) using similar cutoffs/parameters. dRep was run using FastANI as the secondary clustering method. An ANI % threshold of 99% was used for all methods, but otherwise default parameters were used for all methods with 30 threads. Note, skDER employs a stringent 90% aligned fraction (AF) cutoff by default. 
-
-All methods selected at least a single representative genome for each of the 92 distinct species belonging to _Enterococcus_ or _Enterococcus_-like genera in GTDB R207. 
-
-Here are additional details:
-
-|Program/Method|Time in Minutes|# Representative Genomes Selected (% of Total Genomes)|
-|--------------------|------|---------|
-|dRep (MASH & FastANI)|>1000|463 (8.8%)|
-|dRep - without CheckM (MASH & FastANI)|>1000|467 (8.8%)|
-|galah (Dashing & FastANI)|466|472 (8.9%)|
-|skDER - dynamic dereplication (skani)|40|459 (8.7%)|
-|skDER - greedy dereplication with 90% (default in skDER) AF cutoff (skani)|34|807 (15.3%)|
-|skDER - greedy dereplication with 25% AF cutoff (skani)|35|412 (7.8%)|
-
-Because the number of representative _E. faecalis_ genomes was a major difference between the methods, we assessed how many unique genes or ortholog groups were found for the sets of representative genomes for the species. To do this we ran Panaroo to profile orthologous genes across the full set of 1902 *E. faecalis* (classified as such and for which we were able to download a genome from NCBI) and found that the total number of 17,829 unique genes are present in the known/charted in *E. faecalis* pangenome. 
-
-|Program/Method|# Representative *E. faecalis* Genomes Selected (% of Total Genomes)|Panaroo genes discovered (% of Comprehensive Pangenome)| 
-|--------------------|------|---------|
-|dRep (MASH & FastANI)|101|10,787 (60.5%)|
-|dRep - without CheckM (MASH & FastANI)|101|11,185 (62.7%)|
-|galah (Dashing & FastANI)|99|11,025 (61.8%)|
-|skDER - dynamic dereplication (skani)|66|10,263 (57.6%)|  
-|skDER - greedy dereplication with 90% (default in skDER) AF cutoff (skani)|205|14,546 (81.6%)|
-|skDER - greedy dereplication with 25% AF cutoff (skani)|73|9,627 (53.9%)|
-
-## Alternative Approaches to Consider
+For latest benchmarking using skDER v1.2.6 - see the latest preprint - _coming soon_.
 
 If dereplication based on ANI thresholds is not needed these alternate approaches might also be of interest to you:
 
