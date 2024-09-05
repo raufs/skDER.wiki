@@ -2,7 +2,7 @@
 
 For latest benchmarking using skDER v1.2.6 - see the latest preprint - _coming soon_.
 
-## Alternate Approaches
+## Alternate Approaches for Genomic Dereplication
 
 If dereplication based on ANI thresholds is not needed these alternate approaches might also be of interest to you:
 
