@@ -2,6 +2,8 @@
 
 For latest benchmarking using skDER v1.2.6 - see the latest preprint - _coming soon_.
 
+## Alternate Approaches
+
 If dereplication based on ANI thresholds is not needed these alternate approaches might also be of interest to you:
 
 #### 1. Phylogenetic construction and pruning while retaining diversity using Treemer or something like it.
