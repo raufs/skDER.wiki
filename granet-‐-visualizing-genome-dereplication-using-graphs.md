@@ -13,7 +13,7 @@ granet -s skder_greedy_99ANI90AF/Skani_Triangle_Edge_Output.txt \
 <img src="https://github.com/user-attachments/assets/a2cf6c84-68e2-4797-9631-5c90c523f6a6" width="300">
 </p>
 
-> Note, while it might appear there are many singleton black (non-representative genomes), if you zoom in you will see it is on top of a red node. 
+> Note, while it might appear there are many singleton black (non-representative genomes), if you zoom in you will see it is on top of a red node. This is corrected in v1.2.8 onwards where representative nodes are made to be on top.
 
 We can make remake the plot - making the area of the plot smaller and applying a different layout scheme (Kamada-Kawai in this case):
 
