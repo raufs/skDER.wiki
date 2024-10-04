@@ -32,5 +32,41 @@ granet -s skder_greedy_99ANI90AF/Skani_Triangle_Edge_Output.txt \
 ## Usage
 
 ```
+usage: granet [-h] -s SKANI_RESULTS -d DEREPLICATED_RESULTS [-i ANI_CUTOFF] [-f AF_CUTOFF] [-o OUTPUT_PLOT] [-w WIDTH] [-wm] [-l LAYOUT] [-ns NODE_SIZ
 
+        Program: granet
+        Author: Rauf Salamzade
+        Affiliation: Kalan Lab, UW Madison, McMaster University
+
+        granet: graph network - plots a network with representative genomes marked in red.
+
+        E.g. granet -s greedy_skder_results/Skani_Triangle_Edge_Output.txt \
+                    -d greedy_skder_results/Dereplicated_Representative_Genomes/ \
+                    -ns 10 -w 5 -ew 2 -o greedy_skder_granet.png
+
+
+options:
+  -h, --help            show this help message and exit
+  -s SKANI_RESULTS, --skani-results SKANI_RESULTS
+                        Path to skani clustering results - for CiDDER this can be generated via requesting -ns.
+  -d DEREPLICATED_RESULTS, --dereplicated_results DEREPLICATED_RESULTS
+                        Path to Dereplicated_Representative_Genomes/ folder in skDER or CiDDER results folder.
+  -i ANI_CUTOFF, --ani-cutoff ANI_CUTOFF
+                        The ANI cutoff for edges to be shown in the network [Default is 99.0].
+  -f AF_CUTOFF, --af-cutoff AF_CUTOFF
+                        The AF cutoff for edges to be shown in the network [Default is 90.0].
+  -o OUTPUT_PLOT, --output-plot OUTPUT_PLOT
+                        Path to output plot in PNG format [Default is "dereplication_network_view.png"].
+  -w WIDTH, --width WIDTH
+                        Width of the plotting space [Default is 50].
+  -wm, --weak-mode      Apply weak connection mode - to space things out more if too much overlap - not compatible with layout.
+  -l LAYOUT, --layout LAYOUT
+                        The layout mode to use - see: https://python.igraph.org/en/stable/tutorial.html#layout-algorithms [Default is "fruchterman_rei
+  -ns NODE_SIZE, --node-size NODE_SIZE
+                        The node size [Default is 3].
+  -ew EDGE_WIDTH, --edge-width EDGE_WIDTH
+                        The edge width [Default is 0.5].
+  -rs RANDOM_SEED, --random-seed RANDOM_SEED
+                        Random seed to control layout reproducability [Default is 1234].
+  -v, --version         Report version of granet.
 ```
