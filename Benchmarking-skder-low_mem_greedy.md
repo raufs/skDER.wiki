@@ -5,6 +5,5 @@ For easier identification of the results for this mode, we also label them:
 - **a** denotes skder low_mem_greedy 90% ANI and 25% AF
 - **b** denotes skder low_mem_greedy 90% ANI and 90% AF
 
-<img width="700" height="550" alt="image" src="https://github.com/user-attachments/assets/3fb63af2-0027-4364-b730-bef8b9fb351e" />
-
+<img width="800" height="620" alt="image" src="https://github.com/user-attachments/assets/66f0e57a-10a8-4b91-abe8-9c96082782b7" />
 
