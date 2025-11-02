@@ -1,6 +1,6 @@
 ## Comparison to dRep and galah for collapsing redundancy of _Enterococcus_ genomes 
 
-For latest benchmarking using skDER v1.2.6 - see the latest preprint - _coming soon_.
+For latest benchmarking using skDER v1.3.3 - see the wiki page: [Benchmarking skder low_mem_greedy](https://github.com/raufs/skDER/wiki/Benchmarking-skder-low_mem_greedy).
 
 ## Alternate Approaches for Genomic Dereplication
 
