@@ -1,3 +1,16 @@
+## Redo of *Enterococcus* GTDB R207 Manuscript Benchmarking to Account for Correction to skDER's `dynamic` algorithm in v1.3.9 and Incorporate Latest Versions of dRep and galah
+
+> [!NOTE]
+> Software versions used for this benchmarking were: skDER v1.3.9, galah v0.6.2, and dRep v4.0.3. For all three programs, skani-based ANI estimation was requested. 
+
+*In progress!*
+
+
+
+---
+
+## Prior Benchmarking to Supplement Manuscript with Results from skDER's `low_mem_greedy` option in v1.3.3
+
 Please find below an updated version of figure panels 4a-c and 5ab from the skDER manuscript with information for `low_mem_greedy` dereplication mode which was introduced in v1.3.3.
 
 For easier identification of the results for this mode, we also label them:
