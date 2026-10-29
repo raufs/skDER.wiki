@@ -38,3 +38,23 @@
 \time -v dRep dereplicate --S_algorithm skani results_updated/dRep_skani_99ANI25AF_with_gICM2/ -nc 0.25 -sa 0.99 -p 30 --genomeInfo checkm2_results/drep_checkm2_data.csv -g All_GTDBR207_Enterococcus_Genomes/*.fna 2> timing_info_updated/dRep_skani_99ANI25AF_with_gICM2.txt
 \time -v dRep dereplicate --S_algorithm skani results_updated/dRep_skani_99ANI90AF_with_gICM2/ -nc 0.90 -sa 0.99 -p 30 --genomeInfo checkm2_results/drep_checkm2_data.csv -g All_GTDBR207_Enterococcus_Genomes/*.fna 2> timing_info_updated/dRep_skani_99ANI90AF_with_gICM2.txt
 ```
+
+## Raw statistics:
+
+```
+row_id	software	method	time	mem	total_rep_count	efaec_rep_countefaec_phylo_breadth	efaec_ogs
+1	cidder	cidder defaults	44.97	9.89	826	179	0.33	15541
+2	skder	skder dynamic 99% ANI & 90% AF	9.68	2.54	399	47	0.18	9873
+3	skder	skder dynamic 99% ANI & 25% AF	10.52	5.81	310	22	0.11	6847
+4	skder	skder greedy 99% ANI & 90% AF	9.73	2.52	807	205	0.37	15139
+5	skder	skder greedy 99% ANI & 25% AF	12.95	5.90	412	73	0.26	10019
+6	skder	skder low_mem_greedy 99% ANI & 90% AF	14.65	0.51	843	219	0.39	15337
+7	skder	skder low_mem_greedy 99% ANI & 25% AF	6.80	0.51	427	85	0.28	10692
+8	dRep	dRep 99% ANI & 90% AF wo CheckM2	70.57	12.76	1565	391	0.47	16494
+9	dRep	dRep 99% ANI & 25% AF wo CheckM2	42.25	12.76	411	77	0.27	10573
+10	dRep	dRep 99% ANI & 90% AF w CheckM2	69.5	12.75	1556	391	0.47	16258
+11	dRep	dRep 99% ANI & 25% AF w CheckM2	37.25	12.75	406	77	0.26	9693
+12	galah	galah 99% ANI & 90% AF wo CheckM2	11.98	2.44	646	146	0.33	13029
+13	galah	galah 99% ANI & 25% AF wo CheckM2	12.60	5.37	417	82	0.27	10760
+14	galah	galah 99% ANI & 90% AF w CheckM2	11.98	2.44	630	118	0.29	12023
+```
